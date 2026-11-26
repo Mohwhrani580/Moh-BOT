@@ -1,7 +1,7 @@
 {
   "bot": {
     "name": "CHISA",
-    "phoneNumber": "8801806XXXXXX",
+    "phoneNumber": "61596897838497",
     "customPairingCode": "",
     "thumbnail": "public/thumbnail.jpg",
     "groupJid": "",
@@ -10,14 +10,14 @@
   },
   "owner": {
     "name": "SIFAT",
-    "organization": "CHISA",
-    "id": "8801806XXXXXX",
+    "organization": "𝕄𝕠𝕙 𝕎𝕙𝕣𝕒𝕟𝕚 🦆💔",
+    "id": "61596897838497",
     "report": true,
     "co": ["880193XXXXXX"]
   },
   "sticker": {
     "packname": "CHISA",
-    "author": "SIFAT"
+    "author": "MOH"
   },
   "msg": {
     "admin": "This command can only be used by group admins!",
@@ -35,7 +35,7 @@
     "gamerestrict": "Game commands are currently restricted to group admins and the owner.",
     "restrict": "This command is currently restricted!",
     "unavailableAtNight": "Bot is unavailable from 12 AM to 6 AM. Please try later.",
-    "footer": "CHISA — by SIFAT ♡",
+    "footer": "CHISA — by Moh Whrani ♛",
     "wait": "Please wait...",
     "notFound": "Nothing found! Please try again.",
     "urlInvalid": "Invalid URL! Please provide a valid link."
